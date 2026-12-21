@@ -1,0 +1,21 @@
+# Windows / GTX 1080: torch installed separately from the cu118 index.
+numpy==1.26.4
+omegaconf==2.3.0
+Pillow==10.1.0
+einops==0.7.0
+transformers==4.36.2
+trimesh==4.0.5
+rembg==2.0.57
+opencv-python-headless==4.11.0.86
+numba==0.68.1
+scipy==1.17.1
+onnxruntime==1.20.1
+huggingface-hub==0.25.2
+imageio[ffmpeg]
+gradio==4.44.1
+fastapi==0.112.2
+starlette==0.38.6
+pydantic==2.10.6
+xatlas==0.0.9
+moderngl==5.10.0
+scikit-image==0.24.0
